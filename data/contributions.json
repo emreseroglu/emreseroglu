@@ -1,7 +1,7 @@
 {
  "user": "emreseroglu",
- "total": 242,
- "current_streak": 26,
+ "total": 243,
+ "current_streak": 27,
  "longest_streak": 33,
  "best_day": {
   "date": "2026-10-06",
@@ -1841,6 +1841,11 @@
   },
   {
    "date": "2026-12-29",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-12-30",
    "level": 0,
    "count": 0
   }
